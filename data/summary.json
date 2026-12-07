@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T00:07:42.301804+00:00",
+  "generated_at": "2026-12-07T05:58:41.751879+00:00",
   "today": "2026-12-07",
   "month_start": "2026-12-01",
   "days_in_month": 31,
@@ -32,7 +32,8 @@
     "by_category": {
       "Party Packages": 991.57,
       "Merchandise": 501.56,
-      "Admission": 227.45
+      "Admission": 227.45,
+      "Giftcards": 20.0
     },
     "transactions": [
       {
@@ -755,6 +756,20 @@
         "lines": 2
       },
       {
+        "ref": "170616689",
+        "name": "Allison Debeljak",
+        "total": 20.0,
+        "status": "Paid",
+        "date": "2026-12-06",
+        "categories": [
+          "Giftcards"
+        ],
+        "location": "Consumer",
+        "groupSize": 1,
+        "discount": 0.0,
+        "lines": 1
+      },
+      {
         "ref": "170168285",
         "name": "Lindsay Calfe",
         "total": 19.26,
@@ -941,9 +956,26 @@
   },
   "today_preview": {
     "date": "2026-12-07",
-    "revenue": 0.0,
-    "booking_count": 0,
-    "transactions": [],
+    "revenue": 20.0,
+    "booking_count": 1,
+    "transactions": [
+      {
+        "paymentId": "181008039",
+        "ref": "170616689",
+        "amount": 20.0,
+        "method": "Cards",
+        "method_variant": "Visa",
+        "tip": 0.0,
+        "createdAt": "2026-12-07T04:10:32Z",
+        "createdTime": "04:10",
+        "name": "Allison Debeljak",
+        "categories": [
+          "Giftcards"
+        ],
+        "booking_date": "2026-12-06",
+        "card_last4": "0375"
+      }
+    ],
     "activity": [
       {
         "ref": "170598232",
@@ -978,12 +1010,12 @@
   "mtd": {
     "month": "December 2026",
     "month_short": "2026-12",
-    "revenue": 5682.21,
+    "revenue": 5702.21,
     "by_category": {
       "Party Packages": 1990.08,
       "Admission": 1445.83,
       "Merchandise": 1429.09,
-      "Giftcards": 323.5,
+      "Giftcards": 343.5,
       "Uncategorized": 134.25,
       "Memberships": 80.15
     },
@@ -1020,12 +1052,12 @@
       },
       {
         "date": "2026-12-07",
-        "revenue": 0.0,
-        "txns": 0
+        "revenue": 20.0,
+        "txns": 1
       }
     ],
-    "projected_full_month_naive_pace": 25164.07,
-    "projected_full_month_blended": 25164.07,
+    "projected_full_month_naive_pace": 25252.64,
+    "projected_full_month_blended": 25252.64,
     "historical_3mo_avg_roller": 0,
     "days_elapsed": 7,
     "days_in_month": 31
@@ -1389,76 +1421,84 @@
     "at_risk_count_60d": 99,
     "at_risk_list": [
       {
-        "ref": "134534854",
-        "name": "Richard Boggs",
+        "ref": "158314996",
+        "name": "Autumn Persinger",
         "visits_30d": 0,
         "visits_60d": 1,
-        "membership_value": 235.4,
-        "since": "2026-01-21"
+        "membership_value": 80.25,
+        "since": "2026-08-10"
       },
       {
-        "ref": "127929545",
-        "name": "Keyonnie Whetstone",
+        "ref": "125210185",
+        "name": "Addi Conine",
+        "visits_30d": 0,
+        "visits_60d": 0,
+        "membership_value": 154.08,
+        "since": "2025-10-14"
+      },
+      {
+        "ref": "165896205",
+        "name": "Maria Widmann",
         "visits_30d": 0,
         "visits_60d": 1,
-        "membership_value": 278.2,
-        "since": "2025-11-17"
+        "membership_value": 85.6,
+        "since": "2026-10-18"
       },
       {
-        "ref": "137130604",
-        "name": "Apurva shikhare",
+        "ref": "125621537",
+        "name": "Ruth Arbaugh",
         "visits_30d": 0,
-        "visits_60d": 0,
-        "membership_value": 80.25,
-        "since": "2026-02-16"
+        "visits_60d": 1,
+        "membership_value": 294.25,
+        "since": "2025-10-19"
       },
       {
-        "ref": "126794541",
-        "name": "Alicia Zha",
+        "ref": "129888570",
+        "name": "Matthew Guerrieri",
         "visits_30d": 0,
         "visits_60d": 0,
-        "membership_value": 239.68,
-        "since": "2025-11-05"
+        "membership_value": 410.88,
+        "since": "2025-12-10"
       },
       {
-        "ref": "169610753",
-        "name": "Anita Steele",
+        "ref": "125735052",
+        "name": "Brittany Kopelcheck",
         "visits_30d": 0,
-        "visits_60d": 0,
-        "membership_value": 40.25,
-        "since": "2026-11-28"
+        "visits_60d": 1,
+        "membership_value": 374.5,
+        "since": "2025-10-20"
       },
       {
-        "ref": "134716383",
-        "name": "Kelcey Reece",
+        "ref": "169409752",
+        "name": "Brittany Schilling",
         "visits_30d": 0,
         "visits_60d": 0,
-        "membership_value": 238.9,
-        "since": "2026-01-24"
+        "membership_value": 26.75,
+        "since": "2026-11-27"
       },
       {
-        "ref": "144512232",
-        "name": "Aly Lewis",
+        "ref": "130338366",
+        "name": "Ayah Elkhatib",
         "visits_30d": 0,
         "visits_60d": 0,
-        "membership_value": 67.0,
-        "since": "2026-04-22"
+        "membership_value": 214.0,
+        "since": "2025-12-16"
       },
       {
-        "ref": "138243172",
-        "name": "Taylor Henson",
+        "ref": "152990366",
+        "name": "Sarah Mossbarger",
         "visits_30d": 0,
         "visits_60d": 0,
-        "membership_value": 80.25,
-        "since": "2026-02-27"
+        "membership_value": 160.5,
+        "since": "2026-07-06"
       },
       {
-        "ref": "155233766",
-        "name": "Garnet Taylor",
+        "ref": "143370639",
+        "name": "asher brunton",
         "visits_30d": 0,
         "visits_60d": 0,
-        "membership_value": 53.5,
-        "since": "2026-07-22"
+        "membership_value": 187.25,
+        "since": "2026-04-10"
       },
       {
         "ref": "138783719",
@@ -1469,116 +1509,44 @@
         "since": "2026-03-03"
       },
       {
-        "ref": "135662583",
-        "name": "Jill Abraham",
+        "ref": "133480081",
+        "name": "Kevin Rhodus",
         "visits_30d": 0,
         "visits_60d": 0,
-        "membership_value": 161.96,
-        "since": "2026-02-02"
+        "membership_value": 376.64,
+        "since": "2026-01-11"
       },
       {
-        "ref": "159642082",
-        "name": "Aimee Beaufait",
+        "ref": "131224393",
+        "name": "Greg Miller",
         "visits_30d": 0,
-        "visits_60d": 1,
-        "membership_value": 80.25,
-        "since": "2026-08-21"
-      },
-      {
-        "ref": "162999701",
-        "name": "Shanna Brokaw",
-        "visits_30d": 0,
-        "visits_60d": 1,
+        "visits_60d": 0,
         "membership_value": 128.4,
-        "since": "2026-09-20"
+        "since": "2025-12-26"
       },
       {
-        "ref": "128489580",
-        "name": "Jordan Baumann",
+        "ref": "130401828",
+        "name": "Tiffany Terry",
         "visits_30d": 0,
         "visits_60d": 0,
-        "membership_value": 278.2,
-        "since": "2025-11-24"
+        "membership_value": 192.6,
+        "since": "2025-12-17"
       },
       {
-        "ref": "125715349",
-        "name": "Jessica Basic",
+        "ref": "152030134",
+        "name": "Tiffany Nordaby",
         "visits_30d": 0,
         "visits_60d": 0,
-        "membership_value": 239.68,
-        "since": "2025-10-20"
+        "membership_value": 42.8,
+        "since": "2026-06-29"
       },
       {
-        "ref": "154568160",
-        "name": "Mary Fox",
-        "visits_30d": 0,
-        "visits_60d": 0,
-        "membership_value": 107.0,
-        "since": "2026-07-17"
-      },
-      {
-        "ref": "124471142",
-        "name": "Danielle Lawwell",
-        "visits_30d": 0,
-        "visits_60d": 0,
-        "membership_value": 260.3,
-        "since": "2025-10-05"
-      },
-      {
-        "ref": "134620835",
-        "name": "Sarah Audi",
-        "visits_30d": 0,
-        "visits_60d": 0,
-        "membership_value": 235.4,
-        "since": "2026-01-23"
-      },
-      {
-        "ref": "125811846",
-        "name": "Joelle Baldwin",
+        "ref": "125881093",
+        "name": "Toni Marmon",
         "visits_30d": 0,
         "visits_60d": 1,
-        "membership_value": 239.68,
-        "since": "2025-10-22"
-      },
-      {
-        "ref": "141975169",
-        "name": "Shanna A Brokaw",
-        "visits_30d": 0,
-        "visits_60d": 0,
-        "membership_value": 85.6,
-        "since": "2026-03-29"
-      },
-      {
-        "ref": "158039316",
-        "name": "Gandherva Guna Thilak",
-        "visits_30d": 0,
-        "visits_60d": 0,
-        "membership_value": 171.2,
-        "since": "2026-08-08"
-      },
-      {
-        "ref": "127515192",
-        "name": "Mckenzie King",
-        "visits_30d": 0,
-        "visits_60d": 1,
-        "membership_value": 278.2,
-        "since": "2025-11-14"
-      },
-      {
-        "ref": "162536412",
-        "name": "cinda Lemont",
-        "visits_30d": 0,
-        "visits_60d": 1,
-        "membership_value": 80.25,
-        "since": "2026-09-15"
-      },
-      {
-        "ref": "124215213",
-        "name": "Ashlynn Dafler",
-        "visits_30d": 0,
-        "visits_60d": 1,
-        "membership_value": 256.8,
-        "since": "2025-10-03"
+        "membership_value": 243.18,
+        "since": "2025-10-24"
       },
       {
         "ref": "160350546",
@@ -1589,126 +1557,190 @@
         "since": "2026-08-26"
       },
       {
-        "ref": "129954197",
-        "name": "Allison Costello",
+        "ref": "162090239",
+        "name": "Shahad Alnuaimi",
+        "visits_30d": 0,
+        "visits_60d": 0,
+        "membership_value": 80.25,
+        "since": "2026-09-11"
+      },
+      {
+        "ref": "141975169",
+        "name": "Shanna A Brokaw",
+        "visits_30d": 0,
+        "visits_60d": 0,
+        "membership_value": 85.6,
+        "since": "2026-03-29"
+      },
+      {
+        "ref": "141664710",
+        "name": "Kendra Hall",
         "visits_30d": 0,
         "visits_60d": 1,
-        "membership_value": 256.8,
-        "since": "2025-12-12"
+        "membership_value": 342.4,
+        "since": "2026-03-27"
       },
       {
-        "ref": "150848465",
-        "name": "shri Biradar",
+        "ref": "163159965",
+        "name": "Hailey Tharani",
+        "visits_30d": 0,
+        "visits_60d": 1,
+        "membership_value": 53.5,
+        "since": "2026-09-21"
+      },
+      {
+        "ref": "164277709",
+        "name": "Surendar Dorai",
         "visits_30d": 0,
         "visits_60d": 0,
+        "membership_value": 85.6,
+        "since": "2026-10-03"
+      },
+      {
+        "ref": "131225533",
+        "name": "Rajita thakur",
+        "visits_30d": 0,
+        "visits_60d": 0,
+        "membership_value": 260.3,
+        "since": "2025-12-26"
+      },
+      {
+        "ref": "153761855",
+        "name": "Fralisia Jefferson",
+        "visits_30d": 0,
+        "visits_60d": 1,
         "membership_value": 133.75,
-        "since": "2026-06-20"
+        "since": "2026-07-12"
       },
       {
-        "ref": "129833247",
-        "name": "Majd Nabulsi",
+        "ref": "162536412",
+        "name": "cinda Lemont",
         "visits_30d": 0,
-        "visits_60d": 0,
-        "membership_value": 410.88,
-        "since": "2025-12-09"
+        "visits_60d": 1,
+        "membership_value": 80.25,
+        "since": "2026-09-15"
       },
       {
-        "ref": "145592945",
-        "name": "Rosie Mehaffie",
+        "ref": "131683319",
+        "name": "Brittney Bogantz",
         "visits_30d": 0,
         "visits_60d": 0,
-        "membership_value": 224.0,
-        "since": "2026-05-03"
-      },
-      {
-        "ref": "131718315",
-        "name": "Shazia Mikhaylyuk",
-        "visits_30d": 0,
-        "visits_60d": 0,
-        "membership_value": 235.4,
+        "membership_value": 212.44,
         "since": "2025-12-29"
+      },
+      {
+        "ref": "127834862",
+        "name": "Linda Pinkerton",
+        "visits_30d": 0,
+        "visits_60d": 0,
+        "membership_value": 376.64,
+        "since": "2025-11-16"
+      },
+      {
+        "ref": "131683078",
+        "name": "Maureen Flanagan",
+        "visits_30d": 0,
+        "visits_60d": 0,
+        "membership_value": 143.96,
+        "since": "2025-12-29"
+      },
+      {
+        "ref": "166624696",
+        "name": "John Hodges",
+        "visits_30d": 0,
+        "visits_60d": 1,
+        "membership_value": 26.75,
+        "since": "2026-10-29"
+      },
+      {
+        "ref": "133071162",
+        "name": "Hannah Hultberg",
+        "visits_30d": 0,
+        "visits_60d": 0,
+        "membership_value": 149.8,
+        "since": "2026-01-07"
       }
     ],
     "top_users_30d": [
       {
-        "ref": "126881627",
-        "name": "Courtney Abshier",
-        "visits_30d": 1,
-        "visits_60d": 1,
-        "membership_value": 278.2,
-        "since": "2025-11-07"
-      },
-      {
-        "ref": "165393825",
-        "name": "Andrea Hughes",
-        "visits_30d": 1,
-        "visits_60d": 1,
-        "membership_value": 57.0,
-        "since": "2026-10-15"
-      },
-      {
-        "ref": "149089711",
-        "name": "Meredith Beutel",
-        "visits_30d": 1,
-        "visits_60d": 1,
-        "membership_value": 160.5,
-        "since": "2026-06-06"
-      },
-      {
-        "ref": "124217333",
-        "name": "Leanna George",
-        "visits_30d": 1,
-        "visits_60d": 1,
-        "membership_value": 214.0,
-        "since": "2025-10-03"
-      },
-      {
-        "ref": "163087443",
-        "name": "Mariko McCready",
-        "visits_30d": 1,
-        "visits_60d": 1,
-        "membership_value": 128.4,
-        "since": "2026-09-20"
-      },
-      {
-        "ref": "126335286",
-        "name": "Alex Lopez",
-        "visits_30d": 1,
-        "visits_60d": 1,
-        "membership_value": 239.68,
-        "since": "2025-10-30"
-      },
-      {
-        "ref": "167878655",
-        "name": "Sarah Ondracek",
-        "visits_30d": 1,
-        "visits_60d": 1,
-        "membership_value": 42.8,
-        "since": "2026-11-12"
-      },
-      {
-        "ref": "156981494",
-        "name": "Hui Liu",
-        "visits_30d": 1,
-        "visits_60d": 1,
-        "membership_value": 133.75,
-        "since": "2026-08-01"
-      },
-      {
-        "ref": "126819382",
-        "name": "Alex Krajcovic",
-        "visits_30d": 1,
-        "visits_60d": 1,
-        "membership_value": 374.5,
-        "since": "2025-11-06"
-      },
-      {
-        "ref": "162695885",
-        "name": "Tiffany Maruyama",
+        "ref": "165147669",
+        "name": "Evelina Haren",
         "visits_30d": 1,
         "visits_60d": 1,
         "membership_value": 53.5,
-        "since": "2026-09-18"
+        "since": "2026-10-12"
+      },
+      {
+        "ref": "133009212",
+        "name": "Rebecca McAllister",
+        "visits_30d": 1,
+        "visits_60d": 1,
+        "membership_value": 410.88,
+        "since": "2026-01-06"
+      },
+      {
+        "ref": "133367931",
+        "name": "Kelsey Krueger",
+        "visits_30d": 1,
+        "visits_60d": 1,
+        "membership_value": 235.4,
+        "since": "2026-01-10"
+      },
+      {
+        "ref": "167752519",
+        "name": "Christa Brickey",
+        "visits_30d": 1,
+        "visits_60d": 1,
+        "membership_value": 26.75,
+        "since": "2026-11-11"
+      },
+      {
+        "ref": "169984799",
+        "name": "Elizabeth Grimm",
+        "visits_30d": 1,
+        "visits_60d": 1,
+        "membership_value": 319.93,
+        "since": "2026-11-30"
+      },
+      {
+        "ref": "133126464",
+        "name": "Sarah Appleby",
+        "visits_30d": 1,
+        "visits_60d": 1,
+        "membership_value": 376.64,
+        "since": "2026-01-08"
+      },
+      {
+        "ref": "134710900",
+        "name": "Rachel Amerine",
+        "visits_30d": 1,
+        "visits_60d": 1,
+        "membership_value": 376.64,
+        "since": "2026-01-24"
+      },
+      {
+        "ref": "168510541",
+        "name": "Ellie Rhue",
+        "visits_30d": 1,
+        "visits_60d": 1,
+        "membership_value": 26.75,
+        "since": "2026-11-18"
+      },
+      {
+        "ref": "169518073",
+        "name": "Allison Begezda",
+        "visits_30d": 1,
+        "visits_60d": 1,
+        "membership_value": 319.93,
+        "since": "2026-11-27"
+      },
+      {
+        "ref": "167376815",
+        "name": "Mindy Deno",
+        "visits_30d": 1,
+        "visits_60d": 1,
+        "membership_value": 42.8,
+        "since": "2026-11-07"
       }
     ],
     "visits_daily": [
@@ -1841,27 +1873,27 @@
     "catalog_count": 129
   },
   "channel_mix_30d": {
-    "Consumer": 16554.39,
+    "Consumer": 16574.39,
     "Doorlist": 12461.99,
     "VenueManager": 253.2
   },
   "alerts": [],
   "gx": {
-    "total_responses": 234,
-    "fan_count": 213,
+    "total_responses": 235,
+    "fan_count": 214,
     "critic_count": 21,
-    "fan_rate_pct": 91.0,
-    "avg_overall": 4.59,
-    "avg_overall_30d": 4.6,
+    "fan_rate_pct": 91.1,
+    "avg_overall": 4.6,
+    "avg_overall_30d": 4.62,
     "rating_distribution": {
-      "5": 169,
+      "5": 170,
       "4": 44,
       "3": 15,
       "2": 3,
       "1": 3
     },
     "sub_ratings": {
-      "service": 4.78,
+      "service": 4.79,
       "safety": 4.78,
       "facilities": 4.67,
       "value": 4.28
@@ -1869,15 +1901,15 @@
     "top_reasons": [
       {
         "reason": "Friendliness",
-        "count": 126
+        "count": 127
       },
       {
         "reason": "Cleanliness",
-        "count": 114
+        "count": 115
       },
       {
         "reason": "Maintenance",
-        "count": 112
+        "count": 113
       },
       {
         "reason": "Equipment",
@@ -1885,19 +1917,19 @@
       },
       {
         "reason": "Helpfulness",
-        "count": 89
+        "count": 90
       },
       {
         "reason": "Professionalism",
-        "count": 88
+        "count": 89
+      },
+      {
+        "reason": "Consideration",
+        "count": 73
       },
       {
         "reason": "FamilyFriendly",
         "count": 73
-      },
-      {
-        "reason": "Consideration",
-        "count": 72
       }
     ],
     "unactioned_detractors": [
@@ -2135,6 +2167,19 @@
     ],
     "recent": [
       {
+        "id": "16726788",
+        "rating": 5,
+        "isFan": true,
+        "isCritic": false,
+        "service": 5,
+        "safety": 5,
+        "facilities": 5,
+        "value": 4,
+        "createdDate": "2026-12-06T20:01:21Z",
+        "actioned": false,
+        "ref": "167348031"
+      },
+      {
         "id": "16653961",
         "rating": 5,
         "isFan": true,
@@ -2250,19 +2295,6 @@
         "createdDate": "2026-11-21T17:12:11Z",
         "actioned": false,
         "ref": "168705350"
-      },
-      {
-        "id": "16289285",
-        "rating": 5,
-        "isFan": true,
-        "isCritic": false,
-        "service": null,
-        "safety": null,
-        "facilities": null,
-        "value": 5,
-        "createdDate": "2026-11-21T14:12:16Z",
-        "actioned": false,
-        "ref": "168488303"
       }
     ]
   }
