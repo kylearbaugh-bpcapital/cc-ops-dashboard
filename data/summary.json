@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-06T15:14:56.998247+00:00",
-  "today": "2026-12-06",
+  "generated_at": "2026-12-07T00:07:42.301804+00:00",
+  "today": "2026-12-07",
   "month_start": "2026-12-01",
   "days_in_month": 31,
-  "days_elapsed": 6,
+  "days_elapsed": 7,
   "venue_name": "Construction Corner",
   "categories": [
     "Admission",
@@ -15,903 +15,305 @@
     "Special Events"
   ],
   "today_view": {
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "label": "Yesterday",
-    "revenue": 884.62,
-    "revenue_yesterday": 1399.68,
+    "revenue": 1035.37,
+    "revenue_yesterday": 884.62,
     "comparison_label": "Day before",
-    "booking_count": 29,
-    "txn_count": 29,
-    "gross_sales": 884.62,
+    "booking_count": 32,
+    "txn_count": 32,
+    "gross_sales": 1035.37,
     "refunds": 0.0,
     "by_method": {
-      "Cards": 884.62,
+      "Cards": 1012.61,
+      "Gift card": 22.76,
       "Cash": 0.0
     },
     "by_category": {
-      "Party Packages": 707.45,
-      "Merchandise": 468.19,
-      "Admission": 312.33,
-      "Giftcards": 173.5,
-      "Uncategorized": 134.25
+      "Party Packages": 991.57,
+      "Merchandise": 501.56,
+      "Admission": 227.45
     },
     "transactions": [
       {
-        "paymentId": "180798209",
-        "ref": "170429747",
+        "paymentId": "180987776",
+        "ref": "170598232",
+        "amount": 19.26,
+        "method": "Cards",
+        "method_variant": "Visa",
+        "tip": 0.0,
+        "createdAt": "2026-12-06T23:46:58Z",
+        "createdTime": "23:46",
+        "name": "Jessica Pittman",
+        "categories": [
+          "Admission"
+        ],
+        "booking_date": "2026-12-07",
+        "card_last4": "0080"
+      },
+      {
+        "paymentId": "180940487",
+        "ref": "170554689",
         "amount": 0.0,
         "method": "Cash",
         "method_variant": null,
         "tip": 0.0,
-        "createdAt": "2026-12-05T23:52:12Z",
-        "createdTime": "23:52",
-        "name": "Elena Needham",
+        "createdAt": "2026-12-06T20:57:36Z",
+        "createdTime": "20:57",
+        "name": "Rajita thakur",
         "categories": [
           "Admission"
         ],
-        "booking_date": "2026-12-05",
+        "booking_date": "2026-12-07",
         "card_last4": ""
       },
       {
-        "paymentId": "180775499",
-        "ref": "170409136",
-        "amount": 50.0,
+        "paymentId": "180913303",
+        "ref": "166389308",
+        "amount": 83.46,
         "method": "Cards",
         "method_variant": "Visa",
         "tip": 0.0,
-        "createdAt": "2026-12-05T22:48:51Z",
-        "createdTime": "22:48",
-        "name": "Calib Kerschner",
-        "categories": [
-          "Giftcards"
-        ],
-        "booking_date": "2026-12-05",
-        "card_last4": "5309"
-      },
-      {
-        "paymentId": "180759270",
-        "ref": "159577857",
-        "amount": 8.03,
-        "method": "Cards",
-        "method_variant": "American Express",
-        "tip": 0.0,
-        "createdAt": "2026-12-05T22:06:14Z",
-        "createdTime": "22:06",
-        "name": "Lucas and Mateo's 5th Birthday!",
-        "categories": [
-          "Merchandise",
-          "Party Packages",
-          "Uncategorized"
-        ],
-        "booking_date": "2026-12-05",
-        "card_last4": "9004"
-      },
-      {
-        "paymentId": "180689243",
-        "ref": "170330167",
-        "amount": 247.0,
-        "method": "Cards",
-        "method_variant": "Visa",
-        "tip": 0.0,
-        "createdAt": "2026-12-05T19:06:00Z",
-        "createdTime": "19:06",
-        "name": "",
-        "categories": [
-          "Giftcards",
-          "Merchandise"
-        ],
-        "booking_date": "2026-12-05",
-        "card_last4": "9399"
-      },
-      {
-        "paymentId": "180685794",
-        "ref": "170327004",
-        "amount": 22.76,
-        "method": "Cards",
-        "method_variant": "Mastercard",
-        "tip": 0.0,
-        "createdAt": "2026-12-05T18:56:20Z",
-        "createdTime": "18:56",
-        "name": "Marcus Rogier",
-        "categories": [
-          "Admission",
-          "Merchandise"
-        ],
-        "booking_date": "2026-12-05",
-        "card_last4": "7990"
-      },
-      {
-        "paymentId": "180671841",
-        "ref": "170314172",
-        "amount": 47.74,
-        "method": "Cards",
-        "method_variant": "Mastercard",
-        "tip": 0.0,
-        "createdAt": "2026-12-05T18:12:31Z",
-        "createdTime": "18:12",
-        "name": "Makayla Porter",
-        "categories": [
-          "Admission",
-          "Merchandise"
-        ],
-        "booking_date": "2026-12-05",
-        "card_last4": "2154"
-      },
-      {
-        "paymentId": "180670662",
-        "ref": "170313099",
-        "amount": 27.04,
-        "method": "Cards",
-        "method_variant": "American Express",
-        "tip": 0.0,
-        "createdAt": "2026-12-05T18:08:36Z",
-        "createdTime": "18:08",
-        "name": "Pat Rosmarin",
-        "categories": [
-          "Admission",
-          "Merchandise"
-        ],
-        "booking_date": "2026-12-05",
-        "card_last4": "1001"
-      },
-      {
-        "paymentId": "180670649",
-        "ref": "170313088",
-        "amount": 32.76,
-        "method": "Cards",
-        "method_variant": "Visa",
-        "tip": 0.0,
-        "createdAt": "2026-12-05T18:08:34Z",
-        "createdTime": "18:08",
-        "name": "Sabah Salem",
-        "categories": [
-          "Admission",
-          "Merchandise"
-        ],
-        "booking_date": "2026-12-05",
-        "card_last4": "8330"
-      },
-      {
-        "paymentId": "180665864",
-        "ref": "165980460",
-        "amount": 70.62,
-        "method": "Cards",
-        "method_variant": "Visa",
-        "tip": 0.0,
-        "createdAt": "2026-12-05T17:51:47Z",
-        "createdTime": "17:51",
-        "name": "Avi\u2019s 2nd Birthday",
+        "createdAt": "2026-12-06T19:36:54Z",
+        "createdTime": "19:36",
+        "name": "Ibrahim's 2nd Birthday Party",
         "categories": [
           "Merchandise",
           "Party Packages"
         ],
-        "booking_date": "2026-12-05",
-        "card_last4": "2291"
+        "booking_date": "2026-12-06",
+        "card_last4": "7065"
       },
       {
-        "paymentId": "180659017",
-        "ref": "170302394",
-        "amount": 32.1,
+        "paymentId": "180898812",
+        "ref": "170516011",
+        "amount": 12.84,
         "method": "Cards",
-        "method_variant": "Visa",
+        "method_variant": "Mastercard",
         "tip": 0.0,
-        "createdAt": "2026-12-05T17:23:09Z",
-        "createdTime": "17:23",
-        "name": "Victoria Duffin",
+        "createdAt": "2026-12-06T18:49:57Z",
+        "createdTime": "18:49",
+        "name": "Theodore Johnson",
         "categories": [
           "Admission"
         ],
-        "booking_date": "2026-12-05",
-        "card_last4": "9930"
+        "booking_date": "2026-12-06",
+        "card_last4": "2150"
       },
       {
-        "paymentId": "180639113",
-        "ref": "170283669",
+        "paymentId": "180896502",
+        "ref": "170513875",
         "amount": 0.0,
         "method": "Cash",
         "method_variant": null,
         "tip": 0.0,
-        "createdAt": "2026-12-05T15:26:31Z",
-        "createdTime": "15:26",
-        "name": "Thomas Champieux",
+        "createdAt": "2026-12-06T18:41:17Z",
+        "createdTime": "18:41",
+        "name": "Dania Birchfield",
         "categories": [
           "Admission"
         ],
-        "booking_date": "2026-12-05",
+        "booking_date": "2026-12-06",
         "card_last4": ""
       },
       {
-        "paymentId": "180638984",
-        "ref": "170283545",
-        "amount": 32.1,
-        "method": "Cards",
-        "method_variant": "Visa",
-        "tip": 0.0,
-        "createdAt": "2026-12-05T15:25:17Z",
-        "createdTime": "15:25",
-        "name": "Isha Suri",
-        "categories": [
-          "Admission"
-        ],
-        "booking_date": "2026-12-05",
-        "card_last4": "3351"
-      },
-      {
-        "paymentId": "180637744",
-        "ref": "170282373",
-        "amount": 27.04,
-        "method": "Cards",
-        "method_variant": "Visa",
-        "tip": 0.0,
-        "createdAt": "2026-12-05T15:12:26Z",
-        "createdTime": "15:12",
-        "name": "Katrina Butler",
-        "categories": [
-          "Admission",
-          "Merchandise"
-        ],
-        "booking_date": "2026-12-05",
-        "card_last4": "9399"
-      },
-      {
-        "paymentId": "180635865",
-        "ref": "170280618",
-        "amount": 0.0,
-        "method": "Cash",
-        "method_variant": null,
-        "tip": 0.0,
-        "createdAt": "2026-12-05T14:46:31Z",
-        "createdTime": "14:46",
-        "name": "Ashley Soller",
-        "categories": [
-          "Admission"
-        ],
-        "booking_date": "2026-12-05",
-        "card_last4": ""
-      },
-      {
-        "paymentId": "180635666",
-        "ref": "170280422",
-        "amount": 3.5,
-        "method": "Cards",
-        "method_variant": "Visa",
-        "tip": 0.0,
-        "createdAt": "2026-12-05T14:41:51Z",
-        "createdTime": "14:41",
-        "name": "",
-        "categories": [
-          "Merchandise"
-        ],
-        "booking_date": "2026-12-05",
-        "card_last4": "7779"
-      },
-      {
-        "paymentId": "180635124",
-        "ref": "170279915",
+        "paymentId": "180892950",
+        "ref": "170510561",
         "amount": 7.0,
         "method": "Cards",
         "method_variant": "Visa",
         "tip": 0.0,
-        "createdAt": "2026-12-05T14:25:50Z",
-        "createdTime": "14:25",
-        "name": "",
+        "createdAt": "2026-12-06T18:27:44Z",
+        "createdTime": "18:27",
+        "name": "Kirstin West",
         "categories": [
           "Merchandise"
         ],
-        "booking_date": "2026-12-05",
-        "card_last4": "3332"
+        "booking_date": "2026-12-06",
+        "card_last4": "6190"
       },
       {
-        "paymentId": "180634929",
-        "ref": "170279733",
+        "paymentId": "180886063",
+        "ref": "170504219",
+        "amount": 19.26,
+        "method": "Cards",
+        "method_variant": "Visa",
+        "tip": 0.0,
+        "createdAt": "2026-12-06T18:00:50Z",
+        "createdTime": "18:00",
+        "name": "Kirstin West",
+        "categories": [
+          "Admission"
+        ],
+        "booking_date": "2026-12-06",
+        "card_last4": "5567"
+      },
+      {
+        "paymentId": "180883303",
+        "ref": "170501637",
+        "amount": 22.76,
+        "method": "Gift card",
+        "method_variant": null,
+        "tip": 0.0,
+        "createdAt": "2026-12-06T17:48:06Z",
+        "createdTime": "17:48",
+        "name": "Meg Flowers",
+        "categories": [
+          "Admission",
+          "Merchandise"
+        ],
+        "booking_date": "2026-12-06",
+        "card_last4": ""
+      },
+      {
+        "paymentId": "180877067",
+        "ref": "170495755",
         "amount": 0.0,
         "method": "Cash",
         "method_variant": null,
         "tip": 0.0,
-        "createdAt": "2026-12-05T14:19:20Z",
-        "createdTime": "14:19",
-        "name": "Anita Gardner",
+        "createdAt": "2026-12-06T17:15:49Z",
+        "createdTime": "17:15",
+        "name": "Hui Liu",
         "categories": [
           "Admission"
         ],
-        "booking_date": "2026-12-05",
+        "booking_date": "2026-12-06",
         "card_last4": ""
       },
       {
-        "paymentId": "180634773",
-        "ref": "170279586",
-        "amount": 37.74,
+        "paymentId": "180872809",
+        "ref": "170491775",
+        "amount": 22.76,
         "method": "Cards",
         "method_variant": "Visa",
         "tip": 0.0,
-        "createdAt": "2026-12-05T14:13:47Z",
-        "createdTime": "14:13",
-        "name": "Brihana Castillo",
+        "createdAt": "2026-12-06T16:51:29Z",
+        "createdTime": "16:51",
+        "name": "Justin Almodovar",
         "categories": [
           "Admission",
           "Merchandise"
         ],
-        "booking_date": "2026-12-05",
-        "card_last4": "1190"
+        "booking_date": "2026-12-06",
+        "card_last4": "2179"
       },
       {
-        "paymentId": "180634471",
-        "ref": "170279301",
-        "amount": 3.5,
+        "paymentId": "180868653",
+        "ref": "170487772",
+        "amount": 22.76,
         "method": "Cards",
         "method_variant": "Visa",
         "tip": 0.0,
-        "createdAt": "2026-12-05T14:03:14Z",
-        "createdTime": "14:03",
-        "name": "",
+        "createdAt": "2026-12-06T16:21:18Z",
+        "createdTime": "16:21",
+        "name": "David Bohn",
         "categories": [
+          "Admission",
           "Merchandise"
         ],
-        "booking_date": "2026-12-05",
-        "card_last4": "6784"
+        "booking_date": "2026-12-06",
+        "card_last4": "4426"
       },
       {
-        "paymentId": "180633667",
-        "ref": "170278519",
+        "paymentId": "180867872",
+        "ref": "170487029",
+        "amount": 2.8,
+        "method": "Cards",
+        "method_variant": "Mastercard",
+        "tip": 0.0,
+        "createdAt": "2026-12-06T16:15:31Z",
+        "createdTime": "16:15",
+        "name": "Anastacia Emeterio",
+        "categories": [
+          "Admission",
+          "Merchandise"
+        ],
+        "booking_date": "2026-12-06",
+        "card_last4": "1839"
+      },
+      {
+        "paymentId": "180863849",
+        "ref": "170483250",
         "amount": 22.76,
         "method": "Cards",
         "method_variant": "Mastercard",
         "tip": 0.0,
-        "createdAt": "2026-12-05T12:55:03Z",
-        "createdTime": "12:55",
-        "name": "Elizabeth Scheiderer",
+        "createdAt": "2026-12-06T15:38:12Z",
+        "createdTime": "15:38",
+        "name": "Gabrielle Adrian",
         "categories": [
           "Admission",
           "Merchandise"
         ],
-        "booking_date": "2026-12-05",
-        "card_last4": "1390"
+        "booking_date": "2026-12-06",
+        "card_last4": "3236"
       },
       {
-        "paymentId": "180628492",
-        "ref": "161421967",
-        "amount": 42.8,
+        "paymentId": "180863407",
+        "ref": "170482833",
+        "amount": 19.26,
         "method": "Cards",
-        "method_variant": null,
+        "method_variant": "Mastercard",
         "tip": 0.0,
-        "createdAt": "2026-12-05T08:45:17Z",
-        "createdTime": "08:45",
-        "name": "Viktoriia Muehlman",
+        "createdAt": "2026-12-06T15:32:53Z",
+        "createdTime": "15:32",
+        "name": "Alyssa Long",
         "categories": [
-          "Memberships"
+          "Admission"
         ],
-        "booking_date": "2026-09-05",
-        "card_last4": "5652"
+        "booking_date": "2026-12-06",
+        "card_last4": "5955"
       },
       {
-        "paymentId": "180628482",
-        "ref": "164469127",
-        "amount": 26.75,
+        "paymentId": "180863200",
+        "ref": "170482654",
+        "amount": 22.76,
         "method": "Cards",
-        "method_variant": null,
+        "method_variant": "Visa",
         "tip": 0.0,
-        "createdAt": "2026-12-05T08:45:16Z",
-        "createdTime": "08:45",
-        "name": "Christina Schettini",
-        "categories": [
-          "Memberships"
-        ],
-        "booking_date": "2026-10-05",
-        "card_last4": "0922"
-      },
-      {
-        "paymentId": "180628484",
-        "ref": "161431441",
-        "amount": 26.75,
-        "method": "Cards",
-        "method_variant": null,
-        "tip": 0.0,
-        "createdAt": "2026-12-05T08:45:16Z",
-        "createdTime": "08:45",
-        "name": "David Medve",
-        "categories": [
-          "Memberships",
-          "Merchandise"
-        ],
-        "booking_date": "2026-09-05",
-        "card_last4": "6850"
-      },
-      {
-        "paymentId": "180628438",
-        "ref": "126794541",
-        "amount": 17.12,
-        "method": "Cards",
-        "method_variant": null,
-        "tip": 0.0,
-        "createdAt": "2026-12-05T08:45:15Z",
-        "createdTime": "08:45",
-        "name": "Alicia Zha",
-        "categories": [
-          "Memberships"
-        ],
-        "booking_date": "2025-11-05",
-        "card_last4": "5808"
-      },
-      {
-        "paymentId": "180628440",
-        "ref": "129433624",
-        "amount": 21.4,
-        "method": "Cards",
-        "method_variant": null,
-        "tip": 0.0,
-        "createdAt": "2026-12-05T08:45:15Z",
-        "createdTime": "08:45",
-        "name": "Meredith Henneberry",
-        "categories": [
-          "Memberships"
-        ],
-        "booking_date": "2025-12-05",
-        "card_last4": "8480"
-      },
-      {
-        "paymentId": "180628445",
-        "ref": "126779918",
-        "amount": 26.75,
-        "method": "Cards",
-        "method_variant": null,
-        "tip": 0.0,
-        "createdAt": "2026-12-05T08:45:15Z",
-        "createdTime": "08:45",
-        "name": "Shannon Tyson",
-        "categories": [
-          "Memberships"
-        ],
-        "booking_date": "2025-11-05",
-        "card_last4": "1436"
-      },
-      {
-        "paymentId": "180628446",
-        "ref": "126783150",
-        "amount": 17.12,
-        "method": "Cards",
-        "method_variant": null,
-        "tip": 0.0,
-        "createdAt": "2026-12-05T08:45:15Z",
-        "createdTime": "08:45",
-        "name": "Alexandra Skura",
-        "categories": [
-          "Memberships"
-        ],
-        "booking_date": "2025-11-05",
-        "card_last4": "6277"
-      },
-      {
-        "paymentId": "180628456",
-        "ref": "124436890",
-        "amount": 17.12,
-        "method": "Cards",
-        "method_variant": null,
-        "tip": 0.0,
-        "createdAt": "2026-12-05T08:45:15Z",
-        "createdTime": "08:45",
-        "name": "Kelly Ellis",
-        "categories": [
-          "Memberships"
-        ],
-        "booking_date": "2025-10-05",
-        "card_last4": "4207"
-      },
-      {
-        "paymentId": "180628464",
-        "ref": "124471142",
-        "amount": 17.12,
-        "method": "Cards",
-        "method_variant": null,
-        "tip": 0.0,
-        "createdAt": "2026-12-05T08:45:15Z",
-        "createdTime": "08:45",
-        "name": "Danielle Lawwell",
-        "categories": [
-          "Memberships",
-          "Merchandise"
-        ],
-        "booking_date": "2025-10-05",
-        "card_last4": "2333"
-      }
-    ],
-    "activity": [
-      {
-        "ref": "159577857",
-        "name": "Lucas and Mateo's 5th Birthday!",
-        "total": 671.23,
-        "status": "Paid",
-        "date": "2026-12-05",
-        "categories": [
-          "Merchandise",
-          "Party Packages",
-          "Uncategorized"
-        ],
-        "location": "Consumer",
-        "groupSize": 20,
-        "discount": 131.3,
-        "lines": 5
-      },
-      {
-        "ref": "165980460",
-        "name": "Avi\u2019s 2nd Birthday",
-        "total": 391.77,
-        "status": "Paid",
-        "date": "2026-12-05",
-        "categories": [
-          "Merchandise",
-          "Party Packages"
-        ],
-        "location": "Consumer",
-        "groupSize": 1,
-        "discount": 0.0,
-        "lines": 9
-      },
-      {
-        "ref": "170330167",
-        "name": "",
-        "total": 247.0,
-        "status": "Paid",
-        "date": "2026-12-05",
-        "categories": [
-          "Giftcards",
-          "Merchandise"
-        ],
-        "location": "Doorlist",
-        "groupSize": 1,
-        "discount": 0.0,
-        "lines": 2
-      },
-      {
-        "ref": "170409136",
-        "name": "Calib Kerschner",
-        "total": 50.0,
-        "status": "Paid",
-        "date": "2026-12-05",
-        "categories": [
-          "Giftcards"
-        ],
-        "location": "Consumer",
-        "groupSize": 1,
-        "discount": 0.0,
-        "lines": 1
-      },
-      {
-        "ref": "170314172",
-        "name": "Makayla Porter",
-        "total": 47.74,
-        "status": "Paid",
-        "date": "2026-12-05",
+        "createdAt": "2026-12-06T15:30:37Z",
+        "createdTime": "15:30",
+        "name": "Sarah Elmahdy",
         "categories": [
           "Admission",
           "Merchandise"
         ],
-        "location": "Consumer",
-        "groupSize": 2,
-        "discount": 0.0,
-        "lines": 4
+        "booking_date": "2026-12-06",
+        "card_last4": "7642"
       },
       {
-        "ref": "170037724",
-        "name": "Claire Fawley",
-        "total": 44.94,
-        "status": "Paid",
-        "date": "2026-12-05",
+        "paymentId": "180862932",
+        "ref": "170482394",
+        "amount": 32.1,
+        "method": "Cards",
+        "method_variant": "Mastercard",
+        "tip": 0.0,
+        "createdAt": "2026-12-06T15:27:37Z",
+        "createdTime": "15:27",
+        "name": "Lorin Dowd",
         "categories": [
           "Admission"
         ],
-        "location": "Consumer",
-        "groupSize": 2,
-        "discount": 0.0,
-        "lines": 2
+        "booking_date": "2026-12-06",
+        "card_last4": "0863"
       },
       {
-        "ref": "167672145",
-        "name": "Kendall Oliano",
-        "total": 41.24,
-        "status": "Paid",
-        "date": "2026-12-05",
-        "categories": [
-          "Admission",
-          "Merchandise"
-        ],
-        "location": "Consumer",
-        "groupSize": 2,
-        "discount": 0.0,
-        "lines": 4
-      },
-      {
-        "ref": "170279586",
-        "name": "Brihana Castillo",
-        "total": 37.74,
-        "status": "Paid",
-        "date": "2026-12-05",
-        "categories": [
-          "Admission",
-          "Merchandise"
-        ],
-        "location": "Consumer",
-        "groupSize": 2,
-        "discount": 0.0,
-        "lines": 3
-      },
-      {
-        "ref": "170313088",
-        "name": "Sabah Salem",
-        "total": 32.76,
-        "status": "Paid",
-        "date": "2026-12-05",
-        "categories": [
-          "Admission",
-          "Merchandise"
-        ],
-        "location": "Consumer",
-        "groupSize": 2,
-        "discount": 0.0,
-        "lines": 3
-      },
-      {
-        "ref": "170283545",
-        "name": "Isha Suri",
-        "total": 32.1,
-        "status": "Paid",
-        "date": "2026-12-05",
-        "categories": [
-          "Admission"
-        ],
-        "location": "Doorlist",
-        "groupSize": 2,
-        "discount": 0.0,
-        "lines": 2
-      },
-      {
-        "ref": "170302394",
-        "name": "Victoria Duffin",
-        "total": 32.1,
-        "status": "Paid",
-        "date": "2026-12-05",
-        "categories": [
-          "Admission"
-        ],
-        "location": "Consumer",
-        "groupSize": 2,
-        "discount": 0.0,
-        "lines": 2
-      },
-      {
-        "ref": "170135594",
-        "name": "Amanda Pata",
-        "total": 29.96,
-        "status": "Paid",
-        "date": "2026-12-05",
-        "categories": [
-          "Admission"
-        ],
-        "location": "Consumer",
-        "groupSize": 2,
-        "discount": 0.0,
-        "lines": 1
-      },
-      {
-        "ref": "170282373",
-        "name": "Katrina Butler",
-        "total": 27.04,
-        "status": "Paid",
-        "date": "2026-12-05",
-        "categories": [
-          "Admission",
-          "Merchandise"
-        ],
-        "location": "Doorlist",
-        "groupSize": 2,
-        "discount": 0.0,
-        "lines": 3
-      },
-      {
-        "ref": "170313099",
-        "name": "Pat Rosmarin",
-        "total": 27.04,
-        "status": "Paid",
-        "date": "2026-12-05",
-        "categories": [
-          "Admission",
-          "Merchandise"
-        ],
-        "location": "Doorlist",
-        "groupSize": 2,
-        "discount": 0.0,
-        "lines": 3
-      },
-      {
-        "ref": "169093931",
-        "name": "Robert Kulp",
-        "total": 23.54,
-        "status": "Paid",
-        "date": "2026-12-05",
-        "categories": [
-          "Admission"
-        ],
-        "location": "Consumer",
-        "groupSize": 2,
-        "discount": 0.0,
-        "lines": 2
-      },
-      {
-        "ref": "170278519",
-        "name": "Elizabeth Scheiderer",
-        "total": 22.76,
-        "status": "Paid",
-        "date": "2026-12-05",
-        "categories": [
-          "Admission",
-          "Merchandise"
-        ],
-        "location": "Consumer",
-        "groupSize": 2,
-        "discount": 0.0,
-        "lines": 2
-      },
-      {
-        "ref": "170327004",
-        "name": "Marcus Rogier",
-        "total": 22.76,
-        "status": "Paid",
-        "date": "2026-12-05",
-        "categories": [
-          "Admission",
-          "Merchandise"
-        ],
-        "location": "Doorlist",
-        "groupSize": 2,
-        "discount": 0.0,
-        "lines": 2
-      },
-      {
-        "ref": "170279915",
-        "name": "",
-        "total": 7.0,
-        "status": "Paid",
-        "date": "2026-12-05",
+        "paymentId": "180861187",
+        "ref": "170480720",
+        "amount": 2.8,
+        "method": "Cards",
+        "method_variant": "Visa",
+        "tip": 0.0,
+        "createdAt": "2026-12-06T15:05:40Z",
+        "createdTime": "15:05",
+        "name": "Robert George",
         "categories": [
           "Merchandise"
         ],
-        "location": "Doorlist",
-        "groupSize": 1,
-        "discount": 0.0,
-        "lines": 1
+        "booking_date": "2026-12-06",
+        "card_last4": "1549"
       },
-      {
-        "ref": "170279301",
-        "name": "",
-        "total": 3.5,
-        "status": "Paid",
-        "date": "2026-12-05",
-        "categories": [
-          "Merchandise"
-        ],
-        "location": "Doorlist",
-        "groupSize": 1,
-        "discount": 0.0,
-        "lines": 1
-      },
-      {
-        "ref": "170280422",
-        "name": "",
-        "total": 3.5,
-        "status": "Paid",
-        "date": "2026-12-05",
-        "categories": [
-          "Merchandise"
-        ],
-        "location": "Doorlist",
-        "groupSize": 1,
-        "discount": 0.0,
-        "lines": 1
-      },
-      {
-        "ref": "169828140",
-        "name": "Jaimie Bruggeman",
-        "total": 0.0,
-        "status": "Paid",
-        "date": "2026-12-05",
-        "categories": [
-          "Admission"
-        ],
-        "location": "Consumer",
-        "groupSize": 2,
-        "discount": 28.0,
-        "lines": 1
-      },
-      {
-        "ref": "170278537",
-        "name": "Sarah Filus Jones",
-        "total": 0.0,
-        "status": "Paid",
-        "date": "2026-12-05",
-        "categories": [
-          "Admission"
-        ],
-        "location": "Consumer",
-        "groupSize": 2,
-        "discount": 28.0,
-        "lines": 1
-      },
-      {
-        "ref": "170279733",
-        "name": "Anita Gardner",
-        "total": 0.0,
-        "status": "Paid",
-        "date": "2026-12-05",
-        "categories": [
-          "Admission"
-        ],
-        "location": "Doorlist",
-        "groupSize": 2,
-        "discount": 18.0,
-        "lines": 2
-      },
-      {
-        "ref": "170280618",
-        "name": "Ashley Soller",
-        "total": 0.0,
-        "status": "Paid",
-        "date": "2026-12-05",
-        "categories": [
-          "Admission"
-        ],
-        "location": "Doorlist",
-        "groupSize": 2,
-        "discount": 18.0,
-        "lines": 3
-      },
-      {
-        "ref": "170283669",
-        "name": "Thomas Champieux",
-        "total": 0.0,
-        "status": "Paid",
-        "date": "2026-12-05",
-        "categories": [
-          "Admission"
-        ],
-        "location": "Doorlist",
-        "groupSize": 2,
-        "discount": 18.0,
-        "lines": 1
-      },
-      {
-        "ref": "170285616",
-        "name": "Michael Wert",
-        "total": 0.0,
-        "status": "Paid",
-        "date": "2026-12-05",
-        "categories": [
-          "Admission"
-        ],
-        "location": "Consumer",
-        "groupSize": 2,
-        "discount": 18.0,
-        "lines": 2
-      },
-      {
-        "ref": "170429747",
-        "name": "Elena Needham",
-        "total": 0.0,
-        "status": "Paid",
-        "date": "2026-12-05",
-        "categories": [
-          "Admission"
-        ],
-        "location": "Doorlist",
-        "groupSize": 2,
-        "discount": 18.0,
-        "lines": 2
-      }
-    ]
-  },
-  "today_preview": {
-    "date": "2026-12-06",
-    "revenue": 722.79,
-    "booking_count": 15,
-    "transactions": [
       {
         "paymentId": "180860641",
         "ref": "170480221",
@@ -1192,7 +594,7 @@
         "ref": "166389308",
         "name": "Ibrahim's 2nd Birthday Party",
         "total": 221.08,
-        "status": "PartiallyPaid",
+        "status": "Paid",
         "date": "2026-12-06",
         "categories": [
           "Merchandise",
@@ -1217,6 +619,20 @@
         "groupSize": 2,
         "discount": 0.0,
         "lines": 3
+      },
+      {
+        "ref": "170482394",
+        "name": "Lorin Dowd",
+        "total": 32.1,
+        "status": "Paid",
+        "date": "2026-12-06",
+        "categories": [
+          "Admission"
+        ],
+        "location": "Doorlist",
+        "groupSize": 2,
+        "discount": 0.0,
+        "lines": 2
       },
       {
         "ref": "170168054",
@@ -1264,6 +680,81 @@
         "lines": 2
       },
       {
+        "ref": "170482654",
+        "name": "Sarah Elmahdy",
+        "total": 22.76,
+        "status": "Paid",
+        "date": "2026-12-06",
+        "categories": [
+          "Admission",
+          "Merchandise"
+        ],
+        "location": "Doorlist",
+        "groupSize": 2,
+        "discount": 0.0,
+        "lines": 2
+      },
+      {
+        "ref": "170483250",
+        "name": "Gabrielle Adrian",
+        "total": 22.76,
+        "status": "Paid",
+        "date": "2026-12-06",
+        "categories": [
+          "Admission",
+          "Merchandise"
+        ],
+        "location": "Doorlist",
+        "groupSize": 2,
+        "discount": 0.0,
+        "lines": 2
+      },
+      {
+        "ref": "170487772",
+        "name": "David Bohn",
+        "total": 22.76,
+        "status": "Paid",
+        "date": "2026-12-06",
+        "categories": [
+          "Admission",
+          "Merchandise"
+        ],
+        "location": "Doorlist",
+        "groupSize": 2,
+        "discount": 0.0,
+        "lines": 2
+      },
+      {
+        "ref": "170491775",
+        "name": "Justin Almodovar",
+        "total": 22.76,
+        "status": "Paid",
+        "date": "2026-12-06",
+        "categories": [
+          "Admission",
+          "Merchandise"
+        ],
+        "location": "Doorlist",
+        "groupSize": 2,
+        "discount": 0.0,
+        "lines": 2
+      },
+      {
+        "ref": "170501637",
+        "name": "Meg Flowers",
+        "total": 22.76,
+        "status": "Paid",
+        "date": "2026-12-06",
+        "categories": [
+          "Admission",
+          "Merchandise"
+        ],
+        "location": "Doorlist",
+        "groupSize": 2,
+        "discount": 0.0,
+        "lines": 2
+      },
+      {
         "ref": "170168285",
         "name": "Lindsay Calfe",
         "total": 19.26,
@@ -1276,6 +767,91 @@
         "groupSize": 2,
         "discount": 0.0,
         "lines": 1
+      },
+      {
+        "ref": "170482833",
+        "name": "Alyssa Long",
+        "total": 19.26,
+        "status": "Paid",
+        "date": "2026-12-06",
+        "categories": [
+          "Admission"
+        ],
+        "location": "Doorlist",
+        "groupSize": 2,
+        "discount": 0.0,
+        "lines": 1
+      },
+      {
+        "ref": "170504219",
+        "name": "Kirstin West",
+        "total": 19.26,
+        "status": "Paid",
+        "date": "2026-12-06",
+        "categories": [
+          "Admission"
+        ],
+        "location": "Consumer",
+        "groupSize": 2,
+        "discount": 0.0,
+        "lines": 2
+      },
+      {
+        "ref": "170516011",
+        "name": "Theodore Johnson",
+        "total": 12.84,
+        "status": "Paid",
+        "date": "2026-12-06",
+        "categories": [
+          "Admission"
+        ],
+        "location": "Doorlist",
+        "groupSize": 1,
+        "discount": 0.0,
+        "lines": 1
+      },
+      {
+        "ref": "170510561",
+        "name": "Kirstin West",
+        "total": 7.0,
+        "status": "Paid",
+        "date": "2026-12-06",
+        "categories": [
+          "Merchandise"
+        ],
+        "location": "Doorlist",
+        "groupSize": 1,
+        "discount": 0.0,
+        "lines": 1
+      },
+      {
+        "ref": "170480720",
+        "name": "Robert George",
+        "total": 2.8,
+        "status": "Paid",
+        "date": "2026-12-06",
+        "categories": [
+          "Merchandise"
+        ],
+        "location": "Doorlist",
+        "groupSize": 1,
+        "discount": 0.7,
+        "lines": 1
+      },
+      {
+        "ref": "170487029",
+        "name": "Anastacia Emeterio",
+        "total": 2.8,
+        "status": "Paid",
+        "date": "2026-12-06",
+        "categories": [
+          "Admission",
+          "Merchandise"
+        ],
+        "location": "Doorlist",
+        "groupSize": 2,
+        "discount": 18.0,
+        "lines": 2
       },
       {
         "ref": "170478573",
@@ -1332,17 +908,81 @@
         "groupSize": 2,
         "discount": 36.0,
         "lines": 1
+      },
+      {
+        "ref": "170495755",
+        "name": "Hui Liu",
+        "total": 0.0,
+        "status": "Paid",
+        "date": "2026-12-06",
+        "categories": [
+          "Admission"
+        ],
+        "location": "Doorlist",
+        "groupSize": 2,
+        "discount": 18.0,
+        "lines": 1
+      },
+      {
+        "ref": "170513875",
+        "name": "Dania Birchfield",
+        "total": 0.0,
+        "status": "Paid",
+        "date": "2026-12-06",
+        "categories": [
+          "Admission"
+        ],
+        "location": "Doorlist",
+        "groupSize": 2,
+        "discount": 18.0,
+        "lines": 1
+      }
+    ]
+  },
+  "today_preview": {
+    "date": "2026-12-07",
+    "revenue": 0.0,
+    "booking_count": 0,
+    "transactions": [],
+    "activity": [
+      {
+        "ref": "170598232",
+        "name": "Jessica Pittman",
+        "total": 19.26,
+        "status": "Paid",
+        "date": "2026-12-07",
+        "categories": [
+          "Admission"
+        ],
+        "location": "Consumer",
+        "groupSize": 2,
+        "discount": 0.0,
+        "lines": 1
+      },
+      {
+        "ref": "170554689",
+        "name": "Rajita thakur",
+        "total": 0.0,
+        "status": "Paid",
+        "date": "2026-12-07",
+        "categories": [
+          "Admission"
+        ],
+        "location": "Doorlist",
+        "groupSize": 1,
+        "discount": 0.0,
+        "lines": 1
       }
     ]
   },
   "mtd": {
     "month": "December 2026",
     "month_short": "2026-12",
-    "revenue": 5369.63,
+    "revenue": 5682.21,
     "by_category": {
       "Party Packages": 1990.08,
-      "Merchandise": 1360.99,
-      "Admission": 1284.81,
+      "Admission": 1445.83,
+      "Merchandise": 1429.09,
       "Giftcards": 323.5,
       "Uncategorized": 134.25,
       "Memberships": 80.15
@@ -1375,14 +1015,19 @@
       },
       {
         "date": "2026-12-06",
-        "revenue": 722.79,
-        "txns": 15
+        "revenue": 1035.37,
+        "txns": 32
+      },
+      {
+        "date": "2026-12-07",
+        "revenue": 0.0,
+        "txns": 0
       }
     ],
-    "projected_full_month_naive_pace": 27743.09,
-    "projected_full_month_blended": 27743.09,
+    "projected_full_month_naive_pace": 25164.07,
+    "projected_full_month_blended": 25164.07,
     "historical_3mo_avg_roller": 0,
-    "days_elapsed": 6,
+    "days_elapsed": 7,
     "days_in_month": 31
   },
   "closed_months": {
@@ -1451,11 +1096,11 @@
     },
     "2025-12": {
       "revenue_payments": 0,
-      "booking_count": 73,
+      "booking_count": 74,
       "by_category": {
         "Memberships": 9871.22,
         "Merchandise": 1122.82,
-        "Giftcards": 935.38,
+        "Giftcards": 960.38,
         "Admission": 36.12
       }
     },
@@ -1610,54 +1255,28 @@
   },
   "party_pipeline": {
     "next_30": {
-      "booking_count": 14,
-      "total_revenue": 5990.68
+      "booking_count": 11,
+      "total_revenue": 4615.93
     },
     "next_60": {
-      "booking_count": 19,
-      "total_revenue": 8891.23
+      "booking_count": 16,
+      "total_revenue": 7516.48
     },
     "next_90": {
-      "booking_count": 20,
-      "total_revenue": 9455.99
+      "booking_count": 17,
+      "total_revenue": 8081.24
     }
   },
   "party_deposit_breakdown": {
     "by_status_count": {
-      "Paid": 18,
-      "PartiallyPaid": 1
+      "Paid": 16
     },
     "by_status_revenue": {
-      "Paid": 8670.15,
-      "PartiallyPaid": 221.08
+      "Paid": 7516.48
     }
   },
   "parties_pending_deposit": [],
   "upcoming_parties": [
-    {
-      "ref": "167348031",
-      "name": "Sophie",
-      "date": "2026-12-06",
-      "total": 779.79,
-      "status": "Paid",
-      "group_size": 20
-    },
-    {
-      "ref": "166658133",
-      "name": "Benny\u2019s 2nd Birthday",
-      "date": "2026-12-06",
-      "total": 373.88,
-      "status": "Paid",
-      "group_size": 1
-    },
-    {
-      "ref": "166389308",
-      "name": "Ibrahim's 2nd Birthday Party",
-      "date": "2026-12-06",
-      "total": 221.08,
-      "status": "PartiallyPaid",
-      "group_size": 1
-    },
     {
       "ref": "145888498",
       "name": "Crue's 4th Birthday",
@@ -1729,6 +1348,30 @@
       "total": 705.96,
       "status": "Paid",
       "group_size": 20
+    },
+    {
+      "ref": "170480158",
+      "name": "Naomi\u2019s 3rd Birthday",
+      "date": "2027-01-02",
+      "total": 311.04,
+      "status": "Paid",
+      "group_size": 1
+    },
+    {
+      "ref": "170065527",
+      "name": "Micah's 6th Birthday",
+      "date": "2027-01-03",
+      "total": 110.09,
+      "status": "Paid",
+      "group_size": 1
+    },
+    {
+      "ref": "167301956",
+      "name": "Charlie\u2019s 5th Bitthday",
+      "date": "2027-01-10",
+      "total": 705.96,
+      "status": "Paid",
+      "group_size": 20
     }
   ],
   "memberships": {
@@ -1739,227 +1382,83 @@
     "total_membership_bookings_seen": 496,
     "tickets_membership_count_legacy": 508,
     "mrr_estimate_lifetime_value": 60993.28,
-    "visits_30d_total": 161,
+    "visits_30d_total": 160,
     "visits_60d_total": 204,
     "avg_visits_per_member_30d": 0.53,
-    "at_risk_count_30d": 142,
+    "at_risk_count_30d": 143,
     "at_risk_count_60d": 99,
     "at_risk_list": [
       {
-        "ref": "131525519",
-        "name": "Will Shary",
-        "visits_30d": 0,
-        "visits_60d": 0,
-        "membership_value": 108.36,
-        "since": "2025-12-28"
-      },
-      {
-        "ref": "166745630",
-        "name": "Madison Tribble",
-        "visits_30d": 0,
-        "visits_60d": 1,
-        "membership_value": 53.5,
-        "since": "2026-10-31"
-      },
-      {
-        "ref": "156072112",
-        "name": "Julie Keaton",
-        "visits_30d": 0,
-        "visits_60d": 0,
-        "membership_value": 133.75,
-        "since": "2026-07-27"
-      },
-      {
-        "ref": "131225533",
-        "name": "Rajita thakur",
-        "visits_30d": 0,
-        "visits_60d": 0,
-        "membership_value": 260.3,
-        "since": "2025-12-26"
-      },
-      {
-        "ref": "136346990",
-        "name": "Lindsay Weiser",
-        "visits_30d": 0,
-        "visits_60d": 0,
-        "membership_value": 267.5,
-        "since": "2026-02-10"
-      },
-      {
-        "ref": "169972641",
-        "name": "Jessika Allen",
-        "visits_30d": 0,
-        "visits_60d": 0,
-        "membership_value": 191.53,
-        "since": "2026-11-29"
-      },
-      {
-        "ref": "155316174",
-        "name": "Jenni Rosengarten",
-        "visits_30d": 0,
-        "visits_60d": 0,
-        "membership_value": 107.0,
-        "since": "2026-07-22"
-      },
-      {
-        "ref": "123095411",
-        "name": "Khuloud Alissa",
-        "visits_30d": 0,
-        "visits_60d": 0,
-        "membership_value": 401.25,
-        "since": "2025-09-19"
-      },
-      {
-        "ref": "140486445",
-        "name": "Emily Bradley",
-        "visits_30d": 0,
-        "visits_60d": 1,
-        "membership_value": 240.75,
-        "since": "2026-03-18"
-      },
-      {
-        "ref": "162999701",
-        "name": "Shanna Brokaw",
-        "visits_30d": 0,
-        "visits_60d": 1,
-        "membership_value": 128.4,
-        "since": "2026-09-20"
-      },
-      {
-        "ref": "152969989",
-        "name": "Marilyn Clark",
-        "visits_30d": 0,
-        "visits_60d": 0,
-        "membership_value": 214.0,
-        "since": "2026-07-06"
-      },
-      {
-        "ref": "154568160",
-        "name": "Mary Fox",
-        "visits_30d": 0,
-        "visits_60d": 0,
-        "membership_value": 107.0,
-        "since": "2026-07-17"
-      },
-      {
-        "ref": "123820006",
-        "name": "Katherine Laucher",
-        "visits_30d": 0,
-        "visits_60d": 1,
-        "membership_value": 256.8,
-        "since": "2025-09-27"
-      },
-      {
-        "ref": "125881093",
-        "name": "Toni Marmon",
-        "visits_30d": 0,
-        "visits_60d": 1,
-        "membership_value": 243.18,
-        "since": "2025-10-24"
-      },
-      {
-        "ref": "134527887",
-        "name": "Camryn Packham",
+        "ref": "134534854",
+        "name": "Richard Boggs",
         "visits_30d": 0,
         "visits_60d": 1,
         "membership_value": 235.4,
         "since": "2026-01-21"
       },
       {
-        "ref": "123445599",
-        "name": "Nina Pfeiffer",
+        "ref": "127929545",
+        "name": "Keyonnie Whetstone",
+        "visits_30d": 0,
+        "visits_60d": 1,
+        "membership_value": 278.2,
+        "since": "2025-11-17"
+      },
+      {
+        "ref": "137130604",
+        "name": "Apurva shikhare",
         "visits_30d": 0,
         "visits_60d": 0,
-        "membership_value": 256.8,
-        "since": "2025-09-21"
-      },
-      {
-        "ref": "160350546",
-        "name": "Sohil Shah",
-        "visits_30d": 0,
-        "visits_60d": 1,
-        "membership_value": 110.5,
-        "since": "2026-08-26"
-      },
-      {
-        "ref": "167853476",
-        "name": "Isabel Torres",
-        "visits_30d": 0,
-        "visits_60d": 0,
-        "membership_value": 96.8,
-        "since": "2026-11-11"
-      },
-      {
-        "ref": "124129872",
-        "name": "Masha Pentello",
-        "visits_30d": 0,
-        "visits_60d": 1,
-        "membership_value": 256.8,
-        "since": "2025-10-01"
-      },
-      {
-        "ref": "124471142",
-        "name": "Danielle Lawwell",
-        "visits_30d": 0,
-        "visits_60d": 0,
-        "membership_value": 260.3,
-        "since": "2025-10-05"
-      },
-      {
-        "ref": "142020899",
-        "name": "Casey Harless",
-        "visits_30d": 0,
-        "visits_60d": 0,
-        "membership_value": 214.0,
-        "since": "2026-03-29"
-      },
-      {
-        "ref": "131862560",
-        "name": "Marie Perez",
-        "visits_30d": 0,
-        "visits_60d": 1,
-        "membership_value": 376.64,
-        "since": "2025-12-30"
-      },
-      {
-        "ref": "165896205",
-        "name": "Maria Widmann",
-        "visits_30d": 0,
-        "visits_60d": 1,
-        "membership_value": 85.6,
-        "since": "2026-10-18"
-      },
-      {
-        "ref": "158314996",
-        "name": "Autumn Persinger",
-        "visits_30d": 0,
-        "visits_60d": 1,
         "membership_value": 80.25,
-        "since": "2026-08-10"
+        "since": "2026-02-16"
       },
       {
-        "ref": "138023610",
-        "name": "hillary parker",
+        "ref": "126794541",
+        "name": "Alicia Zha",
         "visits_30d": 0,
         "visits_60d": 0,
-        "membership_value": 816.0,
-        "since": "2026-02-24"
+        "membership_value": 239.68,
+        "since": "2025-11-05"
       },
       {
-        "ref": "154029439",
-        "name": "Colleen Konovodoff",
+        "ref": "169610753",
+        "name": "Anita Steele",
         "visits_30d": 0,
         "visits_60d": 0,
-        "membership_value": 217.5,
-        "since": "2026-07-14"
+        "membership_value": 40.25,
+        "since": "2026-11-28"
       },
       {
-        "ref": "126719445",
-        "name": "Maya\u2019s 3rd Birthday",
+        "ref": "134716383",
+        "name": "Kelcey Reece",
         "visits_30d": 0,
-        "visits_60d": 1,
-        "membership_value": 887.03,
-        "since": "2025-11-03"
+        "visits_60d": 0,
+        "membership_value": 238.9,
+        "since": "2026-01-24"
+      },
+      {
+        "ref": "144512232",
+        "name": "Aly Lewis",
+        "visits_30d": 0,
+        "visits_60d": 0,
+        "membership_value": 67.0,
+        "since": "2026-04-22"
+      },
+      {
+        "ref": "138243172",
+        "name": "Taylor Henson",
+        "visits_30d": 0,
+        "visits_60d": 0,
+        "membership_value": 80.25,
+        "since": "2026-02-27"
+      },
+      {
+        "ref": "155233766",
+        "name": "Garnet Taylor",
+        "visits_30d": 0,
+        "visits_60d": 0,
+        "membership_value": 53.5,
+        "since": "2026-07-22"
       },
       {
         "ref": "138783719",
@@ -1970,38 +1469,214 @@
         "since": "2026-03-03"
       },
       {
-        "ref": "170045475",
-        "name": "Anna Harris",
+        "ref": "135662583",
+        "name": "Jill Abraham",
         "visits_30d": 0,
         "visits_60d": 0,
-        "membership_value": 191.53,
-        "since": "2026-11-30"
+        "membership_value": 161.96,
+        "since": "2026-02-02"
       },
       {
-        "ref": "125210185",
-        "name": "Addi Conine",
+        "ref": "159642082",
+        "name": "Aimee Beaufait",
+        "visits_30d": 0,
+        "visits_60d": 1,
+        "membership_value": 80.25,
+        "since": "2026-08-21"
+      },
+      {
+        "ref": "162999701",
+        "name": "Shanna Brokaw",
+        "visits_30d": 0,
+        "visits_60d": 1,
+        "membership_value": 128.4,
+        "since": "2026-09-20"
+      },
+      {
+        "ref": "128489580",
+        "name": "Jordan Baumann",
         "visits_30d": 0,
         "visits_60d": 0,
-        "membership_value": 154.08,
-        "since": "2025-10-14"
+        "membership_value": 278.2,
+        "since": "2025-11-24"
+      },
+      {
+        "ref": "125715349",
+        "name": "Jessica Basic",
+        "visits_30d": 0,
+        "visits_60d": 0,
+        "membership_value": 239.68,
+        "since": "2025-10-20"
+      },
+      {
+        "ref": "154568160",
+        "name": "Mary Fox",
+        "visits_30d": 0,
+        "visits_60d": 0,
+        "membership_value": 107.0,
+        "since": "2026-07-17"
+      },
+      {
+        "ref": "124471142",
+        "name": "Danielle Lawwell",
+        "visits_30d": 0,
+        "visits_60d": 0,
+        "membership_value": 260.3,
+        "since": "2025-10-05"
+      },
+      {
+        "ref": "134620835",
+        "name": "Sarah Audi",
+        "visits_30d": 0,
+        "visits_60d": 0,
+        "membership_value": 235.4,
+        "since": "2026-01-23"
+      },
+      {
+        "ref": "125811846",
+        "name": "Joelle Baldwin",
+        "visits_30d": 0,
+        "visits_60d": 1,
+        "membership_value": 239.68,
+        "since": "2025-10-22"
+      },
+      {
+        "ref": "141975169",
+        "name": "Shanna A Brokaw",
+        "visits_30d": 0,
+        "visits_60d": 0,
+        "membership_value": 85.6,
+        "since": "2026-03-29"
+      },
+      {
+        "ref": "158039316",
+        "name": "Gandherva Guna Thilak",
+        "visits_30d": 0,
+        "visits_60d": 0,
+        "membership_value": 171.2,
+        "since": "2026-08-08"
+      },
+      {
+        "ref": "127515192",
+        "name": "Mckenzie King",
+        "visits_30d": 0,
+        "visits_60d": 1,
+        "membership_value": 278.2,
+        "since": "2025-11-14"
+      },
+      {
+        "ref": "162536412",
+        "name": "cinda Lemont",
+        "visits_30d": 0,
+        "visits_60d": 1,
+        "membership_value": 80.25,
+        "since": "2026-09-15"
+      },
+      {
+        "ref": "124215213",
+        "name": "Ashlynn Dafler",
+        "visits_30d": 0,
+        "visits_60d": 1,
+        "membership_value": 256.8,
+        "since": "2025-10-03"
+      },
+      {
+        "ref": "160350546",
+        "name": "Sohil Shah",
+        "visits_30d": 0,
+        "visits_60d": 1,
+        "membership_value": 110.5,
+        "since": "2026-08-26"
+      },
+      {
+        "ref": "129954197",
+        "name": "Allison Costello",
+        "visits_30d": 0,
+        "visits_60d": 1,
+        "membership_value": 256.8,
+        "since": "2025-12-12"
+      },
+      {
+        "ref": "150848465",
+        "name": "shri Biradar",
+        "visits_30d": 0,
+        "visits_60d": 0,
+        "membership_value": 133.75,
+        "since": "2026-06-20"
+      },
+      {
+        "ref": "129833247",
+        "name": "Majd Nabulsi",
+        "visits_30d": 0,
+        "visits_60d": 0,
+        "membership_value": 410.88,
+        "since": "2025-12-09"
+      },
+      {
+        "ref": "145592945",
+        "name": "Rosie Mehaffie",
+        "visits_30d": 0,
+        "visits_60d": 0,
+        "membership_value": 224.0,
+        "since": "2026-05-03"
+      },
+      {
+        "ref": "131718315",
+        "name": "Shazia Mikhaylyuk",
+        "visits_30d": 0,
+        "visits_60d": 0,
+        "membership_value": 235.4,
+        "since": "2025-12-29"
       }
     ],
     "top_users_30d": [
       {
-        "ref": "126730179",
-        "name": "Lindsey Runyon",
+        "ref": "126881627",
+        "name": "Courtney Abshier",
         "visits_30d": 1,
         "visits_60d": 1,
-        "membership_value": 374.5,
-        "since": "2025-11-04"
+        "membership_value": 278.2,
+        "since": "2025-11-07"
       },
       {
-        "ref": "160223537",
-        "name": "Bill Mackensen",
+        "ref": "165393825",
+        "name": "Andrea Hughes",
         "visits_30d": 1,
         "visits_60d": 1,
-        "membership_value": 107.0,
-        "since": "2026-08-25"
+        "membership_value": 57.0,
+        "since": "2026-10-15"
+      },
+      {
+        "ref": "149089711",
+        "name": "Meredith Beutel",
+        "visits_30d": 1,
+        "visits_60d": 1,
+        "membership_value": 160.5,
+        "since": "2026-06-06"
+      },
+      {
+        "ref": "124217333",
+        "name": "Leanna George",
+        "visits_30d": 1,
+        "visits_60d": 1,
+        "membership_value": 214.0,
+        "since": "2025-10-03"
+      },
+      {
+        "ref": "163087443",
+        "name": "Mariko McCready",
+        "visits_30d": 1,
+        "visits_60d": 1,
+        "membership_value": 128.4,
+        "since": "2026-09-20"
+      },
+      {
+        "ref": "126335286",
+        "name": "Alex Lopez",
+        "visits_30d": 1,
+        "visits_60d": 1,
+        "membership_value": 239.68,
+        "since": "2025-10-30"
       },
       {
         "ref": "167878655",
@@ -2012,67 +1687,31 @@
         "since": "2026-11-12"
       },
       {
-        "ref": "169518073",
-        "name": "Allison Begezda",
+        "ref": "156981494",
+        "name": "Hui Liu",
         "visits_30d": 1,
         "visits_60d": 1,
-        "membership_value": 319.93,
-        "since": "2026-11-27"
+        "membership_value": 133.75,
+        "since": "2026-08-01"
       },
       {
-        "ref": "126332818",
-        "name": "Devon Mcclellan",
+        "ref": "126819382",
+        "name": "Alex Krajcovic",
         "visits_30d": 1,
         "visits_60d": 1,
-        "membership_value": 239.68,
-        "since": "2025-10-30"
+        "membership_value": 374.5,
+        "since": "2025-11-06"
       },
       {
-        "ref": "123430297",
-        "name": "Jaclyn Caccese",
+        "ref": "162695885",
+        "name": "Tiffany Maruyama",
         "visits_30d": 1,
         "visits_60d": 1,
-        "membership_value": 256.8,
-        "since": "2025-09-21"
-      },
-      {
-        "ref": "163150292",
-        "name": "Noor Anani",
-        "visits_30d": 1,
-        "visits_60d": 1,
-        "membership_value": 80.25,
-        "since": "2026-09-21"
-      },
-      {
-        "ref": "125962523",
-        "name": "Ann Connelly",
-        "visits_30d": 1,
-        "visits_60d": 1,
-        "membership_value": 406.6,
-        "since": "2025-10-26"
-      },
-      {
-        "ref": "123087768",
-        "name": "Bethany Spalsbury",
-        "visits_30d": 1,
-        "visits_60d": 1,
-        "membership_value": 401.25,
-        "since": "2025-09-19"
-      },
-      {
-        "ref": "169418119",
-        "name": "Huy Nguyen",
-        "visits_30d": 1,
-        "visits_60d": 1,
-        "membership_value": 191.53,
-        "since": "2026-11-27"
+        "membership_value": 53.5,
+        "since": "2026-09-18"
       }
     ],
     "visits_daily": [
-      {
-        "date": "2026-11-06",
-        "count": 2
-      },
       {
         "date": "2026-11-07",
         "count": 5
@@ -2159,7 +1798,7 @@
       },
       {
         "date": "2026-11-29",
-        "count": 9
+        "count": 7
       },
       {
         "date": "2026-11-30",
@@ -2187,24 +1826,24 @@
       },
       {
         "date": "2026-12-06",
-        "count": 4
+        "count": 7
       }
     ]
   },
   "customers": {
-    "modified_30d": 8423,
-    "new_this_month": 167,
-    "marketing_optin": 2460
+    "modified_30d": 8462,
+    "new_this_month": 203,
+    "marketing_optin": 2466
   },
   "discounts": {
-    "30d_total_value": 7323.7,
-    "30d_application_count": 357,
+    "30d_total_value": 7183.7,
+    "30d_application_count": 352,
     "catalog_count": 129
   },
   "channel_mix_30d": {
-    "Consumer": 17103.21,
-    "VenueManager": 561.36,
-    "Doorlist": 12749.33
+    "Consumer": 16554.39,
+    "Doorlist": 12461.99,
+    "VenueManager": 253.2
   },
   "alerts": [],
   "gx": {
